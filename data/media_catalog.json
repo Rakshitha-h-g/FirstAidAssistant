@@ -1,0 +1,164 @@
+{
+  "burns": {
+    "videos": [
+      {
+        "id": "61urGQrmeNM",
+        "title": "How to Treat Shock (Burns & Bleeding)",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "cuts_bleeding": {
+    "videos": [
+      {
+        "id": "61urGQrmeNM",
+        "title": "Severe Bleeding and Shock First Aid",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "fractures": {
+    "videos": [
+      {
+        "id": "I-p_YnvOs-0",
+        "title": "Unconscious Casualty & Injury Check",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "cpr": {
+    "videos": [
+      {
+        "id": "6eRwgM2Pa4o",
+        "title": "How to Perform Hands-Only CPR",
+        "channel": "American Red Cross"
+      }
+    ]
+  },
+  "choking": {
+    "videos": [
+      {
+        "id": "SwJlZnu05Cw",
+        "title": "Choking - Adult & Child",
+        "channel": "First Aid Training"
+      }
+    ]
+  },
+  "snake_bite": {
+    "videos": [
+      {
+        "id": "ea1RJUOiNfQ",
+        "title": "Emergency First Aid — Primary Survey",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "electric_shock": {
+    "videos": [
+      {
+        "id": "61urGQrmeNM",
+        "title": "Shock After Injury or Electric Shock",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "heat_stroke": {
+    "videos": [
+      {
+        "id": "61urGQrmeNM",
+        "title": "How to Treat Shock and Heat Emergencies",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "fainting": {
+    "videos": [
+      {
+        "id": "I-p_YnvOs-0",
+        "title": "Unconscious or Fainting Casualty",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "allergic_reactions": {
+    "videos": [
+      {
+        "id": "ycl5w9w0XFc",
+        "title": "First Aid Skills: Anaphylaxis",
+        "channel": "Newcross Healthcare"
+      }
+    ]
+  },
+  "seizures": {
+    "videos": [
+      {
+        "id": "Ovsw7tdneqE",
+        "title": "What To Do If Someone Has A Seizure",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "heart_attack": {
+    "videos": [
+      {
+        "id": "6eRwgM2Pa4o",
+        "title": "Chest Pain Emergency — CPR and First Aid",
+        "channel": "American Red Cross"
+      }
+    ]
+  },
+  "shock": {
+    "videos": [
+      {
+        "id": "61urGQrmeNM",
+        "title": "How to Treat Shock",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "hypotension": {
+    "videos": [
+      {
+        "id": "61urGQrmeNM",
+        "title": "Fainting and Low Blood Pressure — Shock Position",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "stroke": {
+    "videos": [
+      {
+        "id": "Ovsw7tdneqE",
+        "title": "Suspected Stroke — Stay With the Person",
+        "channel": "St John Ambulance"
+      }
+    ]
+  },
+  "hypoglycemia": {
+    "videos": [
+      {
+        "id": "ycl5w9w0XFc",
+        "title": "Diabetic Emergency First Aid",
+        "channel": "Newcross Healthcare"
+      }
+    ]
+  },
+  "asthma_attack": {
+    "videos": [
+      {
+        "id": "SwJlZnu05Cw",
+        "title": "Breathing Emergency First Aid",
+        "channel": "First Aid Training"
+      }
+    ]
+  },
+  "general": {
+    "videos": [
+      {
+        "id": "ea1RJUOiNfQ",
+        "title": "How to do the Primary Survey",
+        "channel": "St John Ambulance"
+      }
+    ]
+  }
+}

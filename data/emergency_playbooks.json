@@ -1,0 +1,352 @@
+{
+  "seizures": {
+    "title": "Seizure First Aid",
+    "reply": "Protect the person during the seizure. Call emergency services if it lasts over 5 minutes.",
+    "steps": [
+      "Clear the area of hard objects",
+      "Place something soft under their head",
+      "Do NOT restrain them",
+      "Time the seizure",
+      "After it stops, put them in recovery position"
+    ],
+    "dos": ["Stay with them", "Loosen tight clothing", "Turn them on their side after it stops"],
+    "donts": ["Do not put anything in their mouth", "Do not hold them down", "Do not give food or drink until alert"],
+    "seek_help_when": "Call emergency services if the seizure lasts over 5 minutes, is their first seizure, they are injured, pregnant, or not waking normally."
+  },
+  "cpr": {
+    "title": "CPR & Unconsciousness",
+    "reply": "Call emergency services immediately. Begin CPR if they are not breathing normally.",
+    "steps": [
+      "Call emergency services now",
+      "Check responsiveness and breathing",
+      "Start chest compressions hard and fast",
+      "Use an AED if available",
+      "Continue until help arrives"
+    ],
+    "dos": ["Stay calm", "Follow emergency operator instructions", "Swap rescuers every 2 minutes if possible"],
+    "donts": ["Do not delay calling for help", "Do not stop CPR unless they breathe normally", "Do not leave them alone"],
+    "seek_help_when": "Immediate emergency medical care is required now."
+  },
+  "burns": {
+    "title": "Burn First Aid",
+    "reply": "Cool the burn under running water. Seek help for large or deep burns.",
+    "steps": [
+      "Cool under running water 10-20 minutes",
+      "Remove jewelry near the burn",
+      "Cover with sterile non-stick dressing",
+      "Keep the person calm and still",
+      "Monitor for shock"
+    ],
+    "dos": ["Use cool running water", "Cover loosely with clean dressing"],
+    "donts": ["Do not use ice", "Do not apply butter or home remedies", "Do not break blisters"],
+    "seek_help_when": "Seek help for burns larger than the palm, on face/hands/joints, or if caused by chemicals or electricity."
+  },
+  "cuts_bleeding": {
+    "title": "Cuts & Bleeding",
+    "reply": "Apply firm pressure to stop bleeding. Call emergency services for severe bleeding.",
+    "steps": [
+      "Wash hands before treating",
+      "Apply direct pressure with clean cloth",
+      "Elevate the injured area if possible",
+      "Keep pressure for at least 10 minutes",
+      "Cover with sterile bandage once bleeding stops"
+    ],
+    "dos": ["Keep pressure steady", "Stay with the person", "Keep them warm if severe"],
+    "donts": ["Do not remove embedded objects", "Do not peek under dressing repeatedly"],
+    "seek_help_when": "Call emergency services if bleeding is severe, spurting, or does not stop after 10 minutes of pressure."
+  },
+  "fractures": {
+    "title": "Fracture First Aid",
+    "reply": "Keep the injured area still. Do not try to straighten the bone.",
+    "steps": [
+      "Keep the person still and calm",
+      "Immobilize the injured area",
+      "Apply ice wrapped in cloth",
+      "Support above and below the injury",
+      "Seek medical evaluation"
+    ],
+    "dos": ["Support the limb", "Apply ice for swelling", "Watch for shock"],
+    "donts": ["Do not straighten the bone", "Do not move them if spine injury possible"],
+    "seek_help_when": "Call emergency services for open fractures, deformed limbs, or head/neck/back injuries."
+  },
+  "choking": {
+    "title": "Choking First Aid",
+    "reply": "If they cannot speak or breathe, act immediately. Call emergency services.",
+    "steps": [
+      "Ask if they are choking",
+      "Call emergency services",
+      "Give 5 back blows between shoulder blades",
+      "Give 5 abdominal thrusts if back blows fail",
+      "Start CPR if they become unresponsive"
+    ],
+    "dos": ["Act quickly", "Encourage coughing if partial choking", "Alternate back blows and thrusts"],
+    "donts": ["Do not finger-sweep unless object is visible", "Do not give water"],
+    "seek_help_when": "Call emergency services for any severe choking episode, even if cleared."
+  },
+  "snake_bite": {
+    "title": "Snake Bite First Aid",
+    "reply": "Keep the person calm and still. Call emergency services or poison control.",
+    "steps": [
+      "Move away from the snake",
+      "Call emergency services",
+      "Keep the person calm and still",
+      "Immobilize the bitten limb below heart level",
+      "Remove tight clothing or jewelry near bite"
+    ],
+    "dos": ["Keep them still", "Note the time of the bite", "Monitor breathing"],
+    "donts": ["Do not cut or suck the wound", "Do not apply a tourniquet", "Do not give alcohol"],
+    "seek_help_when": "All snake bites need medical evaluation. Call emergency services if venomous snake is suspected."
+  },
+  "electric_shock": {
+    "title": "Electric Shock First Aid",
+    "reply": "Do not touch the person until the power source is off. Call emergency services.",
+    "steps": [
+      "Turn off power if safe to do so",
+      "Do not touch them while connected to electricity",
+      "Call emergency services",
+      "Check breathing and start CPR if needed",
+      "Treat burns with cool running water once safe"
+    ],
+    "dos": ["Ensure area is safe first", "Monitor breathing", "Keep them still"],
+    "donts": ["Do not touch them while energized", "Do not move unnecessarily if fall injury possible"],
+    "seek_help_when": "Always seek medical care after significant electric shock, especially with burns or loss of consciousness."
+  },
+  "heat_stroke": {
+    "title": "Heat Stroke First Aid",
+    "reply": "This is a medical emergency. Call emergency services and cool the person rapidly.",
+    "steps": [
+      "Call emergency services immediately",
+      "Move to a cool shaded area",
+      "Remove excess clothing",
+      "Cool with wet cloths, fanning, and ice packs on neck/armpits",
+      "Monitor breathing and consciousness"
+    ],
+    "dos": ["Cool rapidly", "Stay with them", "Give small sips of water only if fully alert"],
+    "donts": ["Do not give alcohol or caffeine", "Do not leave them alone"],
+    "seek_help_when": "Heat stroke always requires emergency medical care."
+  },
+  "fainting": {
+    "title": "Fainting First Aid",
+    "reply": "Help the person lie down and elevate their legs to restore blood flow.",
+    "steps": [
+      "Help them lie on their back",
+      "Elevate legs about 12 inches",
+      "Loosen tight clothing",
+      "Ensure fresh air",
+      "Monitor until fully alert"
+    ],
+    "dos": ["Stay with them", "Check for injury from fall", "Give small sips of water when alert"],
+    "donts": ["Do not slap or shake aggressively", "Do not give food until fully alert"],
+    "seek_help_when": "Call emergency services if they do not wake quickly, hit their head, or have chest pain."
+  },
+  "allergic_reactions": {
+    "title": "Allergic Reaction First Aid",
+    "reply": "Use epinephrine immediately for severe reactions. Call emergency services.",
+    "steps": [
+      "Call emergency services for severe reaction",
+      "Use epinephrine auto-injector if available",
+      "Help them sit or lie flat with legs elevated",
+      "Monitor breathing closely",
+      "Be ready to give second dose if needed"
+    ],
+    "dos": ["Use EpiPen immediately if prescribed", "Stay with them", "Monitor airway"],
+    "donts": ["Do not wait to see if symptoms improve", "Do not substitute antihistamines for epinephrine"],
+    "seek_help_when": "Any suspected anaphylaxis requires emergency services, even after epinephrine."
+  },
+  "heart_attack": {
+    "title": "Heart Attack First Aid",
+    "reply": "Call emergency services immediately. Help the person rest and stay calm.",
+    "steps": [
+      "Call emergency services right away",
+      "Help them sit or lie in a comfortable position",
+      "Loosen tight clothing around neck and chest",
+      "If not allergic, chew one adult aspirin (325mg) or 4 baby aspirin",
+      "Stay with them and monitor breathing until help arrives"
+    ],
+    "dos": ["Stay calm and reassure them", "Keep them still", "Note time symptoms started"],
+    "donts": ["Do not let them drive themselves", "Do not give food or drink", "Do not leave them alone"],
+    "seek_help_when": "Call emergency services immediately for chest pain, pressure, or suspected heart attack."
+  },
+  "stroke": {
+    "title": "Stroke First Aid",
+    "reply": "Time is critical. Call emergency services immediately and note when symptoms started.",
+    "steps": [
+      "Call emergency services immediately",
+      "Note the exact time symptoms started",
+      "Help them lie down with head slightly raised",
+      "Do not give food, drink, or medication",
+      "Stay with them and monitor breathing"
+    ],
+    "dos": ["Use FAST check: Face drooping, Arm weakness, Speech difficulty, Time to call", "Stay calm", "Keep them comfortable"],
+    "donts": ["Do not give aspirin unless directed by emergency operator", "Do not give food or drink", "Do not leave them alone"],
+    "seek_help_when": "Any suspected stroke requires immediate emergency care — every minute counts."
+  },
+  "shock": {
+    "title": "Medical Shock First Aid",
+    "reply": "This may be medical shock after injury or severe illness. Call emergency services if symptoms are severe.",
+    "steps": [
+      "Call emergency services if pale, clammy, confused, or weak",
+      "Help them lie down and elevate legs about 12 inches",
+      "Keep them warm with a blanket",
+      "Loosen tight clothing",
+      "Monitor breathing and consciousness"
+    ],
+    "dos": ["Keep them lying flat", "Stay with them", "Keep warm"],
+    "donts": ["Do not give food or drink if drowsy", "Do not let them stand suddenly", "Do not ignore worsening symptoms"],
+    "seek_help_when": "Call emergency services for fainting, confusion, rapid weak pulse, or shock after injury or bleeding."
+  },
+  "hypotension": {
+    "title": "Low Blood Pressure First Aid",
+    "reply": "Help the person rest and give fluids with salt or sugar if they are fully alert.",
+    "steps": [
+      "Help them lie down and elevate legs about 12 inches",
+      "If fully alert: give small sips of water with a pinch of salt, ORS, or sweet juice",
+      "Loosen tight clothing and ensure fresh air",
+      "Let them rest until symptoms improve",
+      "Call emergency services if confused, chest pain, or repeated fainting"
+    ],
+    "dos": ["Give ORS or salty/sweet fluids if conscious", "Keep legs elevated", "Stay with them"],
+    "donts": ["Do not give fluids if drowsy or unconscious", "Do not let them stand suddenly"],
+    "seek_help_when": "Call emergency services if fainting, chest pain, confusion, or no improvement after rest and fluids."
+  },
+  "hypoglycemia": {
+    "title": "Low Blood Sugar Emergency",
+    "reply": "Give fast-acting sugar if the person is conscious and able to swallow.",
+    "steps": [
+      "If conscious, give 15g fast sugar (juice, glucose tablets, regular soda)",
+      "Wait 15 minutes and recheck alertness",
+      "Repeat sugar if still symptomatic",
+      "Call emergency services if they become unresponsive",
+      "If unconscious, do not give food — call emergency services and place in recovery position"
+    ],
+    "dos": ["Use glucose tablets or juice if available", "Stay with them", "Monitor until alert"],
+    "donts": ["Do not give food or drink if unconscious", "Do not give insulin", "Do not leave them alone"],
+    "seek_help_when": "Call emergency services if they are unconscious, having seizures, or not improving after sugar."
+  },
+  "asthma_attack": {
+    "title": "Asthma Attack First Aid",
+    "reply": "Help them use their inhaler. Call emergency services if breathing does not improve.",
+    "steps": [
+      "Help them sit upright — do not lie down",
+      "Assist with their reliever inhaler (usually blue)",
+      "Give 1 puff every 30-60 seconds up to 10 puffs if needed",
+      "Stay calm and reassure them",
+      "Call emergency services if no improvement after inhaler"
+    ],
+    "dos": ["Keep them sitting upright", "Help with prescribed inhaler", "Stay with them"],
+    "donts": ["Do not lay them flat", "Do not delay calling for help if severe", "Do not leave them alone"],
+    "seek_help_when": "Call emergency services if lips turn blue, they cannot speak, or inhaler does not help."
+  },
+  "poisoning": {
+    "title": "Poisoning First Aid",
+    "reply": "Call emergency services or poison control immediately. Do not induce vomiting unless told to.",
+    "steps": [
+      "Call emergency services or poison control",
+      "Identify what was taken if possible",
+      "Do not induce vomiting unless instructed",
+      "If unconscious, place in recovery position",
+      "Monitor breathing and be ready for CPR"
+    ],
+    "dos": ["Call poison control", "Save containers or labels", "Monitor breathing"],
+    "donts": ["Do not induce vomiting unless instructed", "Do not give food or drink", "Do not wait to see if symptoms develop"],
+    "seek_help_when": "All suspected poisonings need professional guidance — call immediately."
+  },
+  "drowning": {
+    "title": "Drowning First Aid",
+    "reply": "Get the person out of water safely and call emergency services immediately.",
+    "steps": [
+      "Call emergency services",
+      "Remove from water without putting yourself at risk",
+      "Check breathing and pulse",
+      "Start CPR if not breathing normally",
+      "Keep them warm and monitor until help arrives"
+    ],
+    "dos": ["Call for help first", "Start CPR if needed", "Keep warm with dry blankets"],
+    "donts": ["Do not put yourself in danger", "Do not delay CPR", "Do not assume they are fine if breathing returns"],
+    "seek_help_when": "All drowning incidents require emergency medical evaluation, even if they seem recovered."
+  },
+  "head_injury": {
+    "title": "Head Injury First Aid",
+    "reply": "Keep the person still and call emergency services for serious head injuries.",
+    "steps": [
+      "Call emergency services for loss of consciousness, vomiting, or confusion",
+      "Keep them still and calm",
+      "Apply cold compress to swelling",
+      "Monitor breathing and alertness",
+      "Do not move them if neck injury possible"
+    ],
+    "dos": ["Monitor for worsening symptoms", "Apply ice wrapped in cloth", "Stay with them"],
+    "donts": ["Do not move them if spine injury possible", "Do not give food or drink if drowsy", "Do not leave them alone"],
+    "seek_help_when": "Call emergency services for unconsciousness, repeated vomiting, unequal pupils, or confusion after head injury."
+  },
+  "nosebleed": {
+    "title": "Nosebleed First Aid",
+    "reply": "Pinch the soft part of the nose and lean forward. Most nosebleeds stop within 10-15 minutes.",
+    "steps": [
+      "Sit upright and lean slightly forward",
+      "Pinch soft part of nose firmly for 10-15 minutes",
+      "Breathe through mouth",
+      "Apply cold compress to bridge of nose",
+      "Release pressure slowly after 10-15 minutes"
+    ],
+    "dos": ["Lean forward not back", "Pinch continuously", "Stay calm"],
+    "donts": ["Do not tilt head back", "Do not release pressure too early", "Do not pack nose with tissue"],
+    "seek_help_when": "Seek help if bleeding lasts over 20 minutes, follows head injury, or person feels faint."
+  },
+  "sprains": {
+    "title": "Sprain & Strain First Aid",
+    "reply": "Rest, ice, compress, and elevate the injured area.",
+    "steps": [
+      "Rest the injured limb",
+      "Apply ice wrapped in cloth for 15-20 minutes",
+      "Compress with elastic bandage if available",
+      "Elevate above heart level",
+      "Seek medical help if unable to bear weight"
+    ],
+    "dos": ["Use RICE: Rest, Ice, Compression, Elevation", "Remove tight jewelry", "Monitor swelling"],
+    "donts": ["Do not apply heat in first 48 hours", "Do not continue activity if painful", "Do not wrap too tightly"],
+    "seek_help_when": "Seek help if severe pain, deformity, numbness, or unable to move the joint."
+  },
+  "eye_injury": {
+    "title": "Eye Injury First Aid",
+    "reply": "Do not rub the eye. Flush with clean water for chemical exposure and seek urgent care.",
+    "steps": [
+      "Do not rub or press on the eye",
+      "For chemicals: flush with clean water for 15-20 minutes",
+      "Cover both eyes loosely if object is embedded",
+      "Call emergency services for chemical burns or penetrating injury",
+      "Seek urgent eye care for all significant eye injuries"
+    ],
+    "dos": ["Flush chemicals with water immediately", "Keep both eyes covered if one is injured", "Seek specialist care"],
+    "donts": ["Do not rub the eye", "Do not try to remove embedded objects", "Do not use drops unless prescribed"],
+    "seek_help_when": "All chemical eye exposure and penetrating injuries need emergency care immediately."
+  },
+  "hyperventilation": {
+    "title": "Hyperventilation First Aid",
+    "reply": "Help the person slow their breathing and stay calm.",
+    "steps": [
+      "Help them sit comfortably",
+      "Encourage slow breathing through nose",
+      "Breathe in for 4 counts, out for 6 counts",
+      "Stay calm and reassure them",
+      "Call emergency services if chest pain, numbness, or no improvement"
+    ],
+    "dos": ["Stay calm and reassuring", "Guide slow breathing", "Move to fresh air if possible"],
+    "donts": ["Do not use a paper bag", "Do not dismiss their symptoms", "Do not leave if symptoms worsen"],
+    "seek_help_when": "Call emergency services if chest pain, fainting, or first-time severe episode."
+  },
+  "general": {
+    "title": "First Aid Guidance",
+    "reply": "Stay calm and follow the steps below. Call emergency services if unsure.",
+    "steps": [
+      "Ensure the area is safe",
+      "Check the person's condition",
+      "Provide appropriate first aid",
+      "Monitor for changes",
+      "Seek professional help if needed"
+    ],
+    "dos": ["Stay with the person", "Stay calm", "Call for help if unsure"],
+    "donts": ["Do not give food or drink if unconscious", "Do not move them if spinal injury possible"],
+    "seek_help_when": "Seek medical help if symptoms worsen or you are uncertain."
+  }
+}
